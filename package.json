@@ -1,0 +1,41 @@
+{
+  "name": "100x-engineer-skill",
+  "version": "0.2.0",
+  "description": "Skill playbooks that plan the work before coding and prove it works before calling it done.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "keywords": [
+    "agh-plugin",
+    "agent-skills",
+    "skills",
+    "planning",
+    "verification",
+    "prototype",
+    "code-review"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "provides": [
+      "skills"
+    ],
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ]
+      }
+    ]
+  }
+}

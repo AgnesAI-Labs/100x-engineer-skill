@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "100x-engineer-skill",
+  "version": "0.2.0",
   "canonicalId": "npm:100x-engineer-skill@0.2.0",
+  "originRepo": "DeadInternetStudios/100x-engineer-skill",
   "sourceDigest": "sha256:68da893694f47ec0b3e7c54b93632510c37317e1e11ec3cf0edbf5c59b55af3e",
-  "candidateDigest": "sha256:2b1376c4ada6d5dbf284151e613c250cfe45994c7a31fc4ce7520e0c42cef652"
+  "candidateDigest": "sha256:2b1376c4ada6d5dbf284151e613c250cfe45994c7a31fc4ce7520e0c42cef652",
+  "updatedAt": "2026-12-25T13:16:27.794Z"
 }
